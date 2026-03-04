@@ -1,0 +1,154 @@
+body{
+    margin: 0;
+    font-family: tahoma;
+}
+
+div {
+    padding-top: 30px;
+    padding-bottom: 30px;
+    text-align: center;
+}
+
+p {
+  margin: 10px auto;
+  font-size: 18px;
+  text-align: justify;
+  max-width: 980px;
+  line-height: 28px;  
+}
+
+.primeira-prt{
+    background-color: #afddfb;
+    }
+
+.primeira-prt img {
+    width: 150px;
+} 
+
+.primeira-prt p{
+  margin-top: 15px;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.primeira-prt a {
+  font-size: 18px;
+  color: #1d1d1d;
+  border-bottom:2px solid;
+  text-decoration: none;
+  margin-top: 0;
+  margin-bottom: 0;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+
+.segunda-prt img {
+  margin-top: 50px;
+  padding-top: 0;
+}
+
+span {
+  font-weight: bold;
+}
+
+h1 {
+  color: #1d1d1d;
+  margin-bottom: 5px;
+}
+
+h2{
+  color: #1c81c0;
+  margin-top: 0;
+  font-weight: normal;
+}
+
+.sobre img {
+  width: 450px;
+}
+
+.sobre span {
+  color: #1d80c1;
+}
+
+.serviços, .contatos {
+  background-color: #1d80c1;
+}
+
+ h3 {
+  color: #ffffff;
+  font-size: 28px;
+  line-height: 42px;
+  }
+
+  .serviços p {
+    color: #ffffff;
+    line-height: 42px;
+    font-size: 22px;
+    text-align: center;
+    width: 700px;
+  }
+
+  .serviços span {
+    color: #fff81b;
+  }
+
+  .item-serviços {
+    color: #ffffff;
+    line-height: 42px;
+    text-align: left;
+    font-size:22px;
+  }
+
+  .lista-serviços {
+    margin: 40px auto 40px;
+    width: 135px;
+  }
+
+  .corretores h3 {
+    color: #1c81c0;
+    font-size: 28px;
+    line-height: 42px;
+  }
+
+  .corretores img {
+    width: 450px;
+  }
+
+  .corretores span {
+    color:#1d80c1;
+  }
+
+  .contatos span {
+    color: #fff81b;
+  }
+
+  .p-c {
+    color: #ffffff;
+    background-color: #1d1d1d;
+    padding: 15px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+  }
+
+  .lista-contatos {
+    list-style: none;
+    margin: 40px auto 40px;
+    width: 210px;
+  }
+
+  .item-contato {
+    margin-top: 15px;
+    text-align: center;
+    font-size: 18px; 
+  }
+
+  .link-contato {
+    background-color: #ffffff;
+    color: #1d80c1;
+    padding: 2px 5px;
+    border-radius: 5px;
+  }
+
+
+
+
